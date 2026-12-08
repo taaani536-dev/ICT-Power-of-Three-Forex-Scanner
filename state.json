@@ -1,6 +1,6 @@
 {
  "api_usage": {
-  "credits": 28,
+  "credits": 56,
   "date": "2026-12-08"
  },
  "schema_version": 1,
@@ -530,41 +530,6 @@
    "status": "sent",
    "symbol": "AUDJPY"
   },
-  "po3flux-v5|AUDNZD|1H|20261108T1800Z|BUY": {
-   "attempts": 0,
-   "candle_ts": "2026-11-08T18:00:00Z",
-   "detected_at": "2026-11-08T19:46:17Z",
-   "direction": "BUY",
-   "id": "po3flux-v5|AUDNZD|1H|20261108T1800Z|BUY",
-   "last_error": null,
-   "message_id": 85,
-   "sent_at": "2026-11-08T19:49:23Z",
-   "signal": {
-    "candle_ts": "2026-11-08T18:00:00Z",
-    "candles_ago": 0,
-    "detected_at": "2026-11-08T19:46:17Z",
-    "direction": "BUY",
-    "entry": 1.23649,
-    "id": "po3flux-v5|AUDNZD|1H|20261108T1800Z|BUY",
-    "status": "OPEN",
-    "status_ts": null,
-    "stop_loss": 1.2293628569144728,
-    "strategy": "ICT Power of Three | Flux Charts",
-    "symbol": "AUDNZD",
-    "take_profit": 1.2426193430535535,
-    "timeframe": "1H",
-    "values": {
-     "accumulation_bottom": 1.2344324986782482,
-     "accumulation_top": 1.2438875013217519,
-     "atr": 0.0014254286171054484,
-     "manipulation_bottom": 1.23066,
-     "manipulation_direction": "Bearish",
-     "manipulation_top": 1.24232
-    }
-   },
-   "status": "sent",
-   "symbol": "AUDNZD"
-  },
   "po3flux-v5|AUDNZD|1H|20261115T1900Z|BUY": {
    "attempts": 0,
    "candle_ts": "2026-11-15T19:00:00Z",
@@ -1018,6 +983,41 @@
     }
    },
    "status": "expired",
+   "symbol": "CADCHF"
+  },
+  "po3flux-v5|CADCHF|1H|20261208T1800Z|SELL": {
+   "attempts": 0,
+   "candle_ts": "2026-12-08T18:00:00Z",
+   "detected_at": "2026-12-08T20:19:04Z",
+   "direction": "SELL",
+   "id": "po3flux-v5|CADCHF|1H|20261208T1800Z|SELL",
+   "last_error": null,
+   "message_id": 192,
+   "sent_at": "2026-12-08T20:22:25Z",
+   "signal": {
+    "candle_ts": "2026-12-08T18:00:00Z",
+    "candles_ago": 1,
+    "detected_at": "2026-12-08T20:19:04Z",
+    "direction": "SELL",
+    "entry": 0.60049,
+    "id": "po3flux-v5|CADCHF|1H|20261208T1800Z|SELL",
+    "status": "OPEN",
+    "status_ts": null,
+    "stop_loss": 0.6039230032625814,
+    "strategy": "ICT Power of Three | Flux Charts",
+    "symbol": "CADCHF",
+    "take_profit": 0.59753761719418,
+    "timeframe": "1H",
+    "values": {
+     "accumulation_bottom": 0.5963660803774105,
+     "accumulation_top": 0.6002439196225896,
+     "atr": 0.0006866006525162902,
+     "manipulation_bottom": 0.59864,
+     "manipulation_direction": "Bullish",
+     "manipulation_top": 0.6007
+    }
+   },
+   "status": "sent",
    "symbol": "CADCHF"
   },
   "po3flux-v5|CADJPY|1H|20261109T1600Z|BUY": {
@@ -2945,41 +2945,6 @@
    "status": "expired",
    "symbol": "GBPJPY"
   },
-  "po3flux-v5|GBPNZD|1H|20261108T1800Z|BUY": {
-   "attempts": 0,
-   "candle_ts": "2026-11-08T18:00:00Z",
-   "detected_at": "2026-11-08T19:46:17Z",
-   "direction": "BUY",
-   "id": "po3flux-v5|GBPNZD|1H|20261108T1800Z|BUY",
-   "last_error": null,
-   "message_id": 86,
-   "sent_at": "2026-11-08T19:49:39Z",
-   "signal": {
-    "candle_ts": "2026-11-08T18:00:00Z",
-    "candles_ago": 0,
-    "detected_at": "2026-11-08T19:46:17Z",
-    "direction": "BUY",
-    "entry": 2.39894,
-    "id": "po3flux-v5|GBPNZD|1H|20261108T1800Z|BUY",
-    "status": "OPEN",
-    "status_ts": null,
-    "stop_loss": 2.3874578437966463,
-    "strategy": "ICT Power of Three | Flux Charts",
-    "symbol": "GBPNZD",
-    "take_profit": 2.4088146543348845,
-    "timeframe": "1H",
-    "values": {
-     "accumulation_bottom": 2.4044819584428208,
-     "accumulation_top": 2.4193480415571793,
-     "atr": 0.0022964312406707622,
-     "manipulation_bottom": 2.39605,
-     "manipulation_direction": "Bearish",
-     "manipulation_top": 2.41697
-    }
-   },
-   "status": "sent",
-   "symbol": "GBPNZD"
-  },
   "po3flux-v5|GBPNZD|1H|20261115T1900Z|SELL": {
    "attempts": 0,
    "candle_ts": "2026-11-15T19:00:00Z",
@@ -3260,41 +3225,6 @@
    "status": "expired",
    "symbol": "GBPUSD"
   },
-  "po3flux-v5|NZDCAD|1H|20261108T1800Z|SELL": {
-   "attempts": 0,
-   "candle_ts": "2026-11-08T18:00:00Z",
-   "detected_at": "2026-11-08T19:46:17Z",
-   "direction": "SELL",
-   "id": "po3flux-v5|NZDCAD|1H|20261108T1800Z|SELL",
-   "last_error": null,
-   "message_id": 87,
-   "sent_at": "2026-11-08T19:49:54Z",
-   "signal": {
-    "candle_ts": "2026-11-08T18:00:00Z",
-    "candles_ago": 0,
-    "detected_at": "2026-11-08T19:46:17Z",
-    "direction": "SELL",
-    "entry": 0.78441,
-    "id": "po3flux-v5|NZDCAD|1H|20261108T1800Z|SELL",
-    "status": "OPEN",
-    "status_ts": null,
-    "stop_loss": 0.789117886521672,
-    "strategy": "ICT Power of Three | Flux Charts",
-    "symbol": "NZDCAD",
-    "take_profit": 0.7803612175913621,
-    "timeframe": "1H",
-    "values": {
-     "accumulation_bottom": 0.7798837691014088,
-     "accumulation_top": 0.7845662308985911,
-     "atr": 0.0009415773043343905,
-     "manipulation_bottom": 0.77786,
-     "manipulation_direction": "Bullish",
-     "manipulation_top": 0.78692
-    }
-   },
-   "status": "sent",
-   "symbol": "NZDCAD"
-  },
   "po3flux-v5|NZDCAD|1H|20261112T0700Z|BUY": {
    "attempts": 0,
    "candle_ts": "2026-11-12T07:00:00Z",
@@ -3505,41 +3435,6 @@
    "status": "sent",
    "symbol": "NZDCAD"
   },
-  "po3flux-v5|NZDCHF|1H|20261108T1800Z|BUY": {
-   "attempts": 0,
-   "candle_ts": "2026-11-08T18:00:00Z",
-   "detected_at": "2026-11-08T19:46:17Z",
-   "direction": "BUY",
-   "id": "po3flux-v5|NZDCHF|1H|20261108T1800Z|BUY",
-   "last_error": null,
-   "message_id": 88,
-   "sent_at": "2026-11-08T19:50:09Z",
-   "signal": {
-    "candle_ts": "2026-11-08T18:00:00Z",
-    "candles_ago": 0,
-    "detected_at": "2026-11-08T19:46:17Z",
-    "direction": "BUY",
-    "entry": 0.45595,
-    "id": "po3flux-v5|NZDCHF|1H|20261108T1800Z|BUY",
-    "status": "OPEN",
-    "status_ts": null,
-    "stop_loss": 0.45274081427117663,
-    "strategy": "ICT Power of Three | Flux Charts",
-    "symbol": "NZDCHF",
-    "take_profit": 0.45870989972678816,
-    "timeframe": "1H",
-    "values": {
-     "accumulation_bottom": 0.452837600322777,
-     "accumulation_top": 0.456622399677223,
-     "atr": 0.0006418371457646733,
-     "manipulation_bottom": 0.45152,
-     "manipulation_direction": "Bearish",
-     "manipulation_top": 0.45694
-    }
-   },
-   "status": "sent",
-   "symbol": "NZDCHF"
-  },
   "po3flux-v5|NZDCHF|1H|20261111T2200Z|SELL": {
    "attempts": 0,
    "candle_ts": "2026-11-11T22:00:00Z",
@@ -3679,41 +3574,6 @@
    },
    "status": "expired",
    "symbol": "NZDCHF"
-  },
-  "po3flux-v5|NZDJPY|1H|20261108T1900Z|SELL": {
-   "attempts": 0,
-   "candle_ts": "2026-11-08T19:00:00Z",
-   "detected_at": "2026-11-08T20:40:37Z",
-   "direction": "SELL",
-   "id": "po3flux-v5|NZDJPY|1H|20261108T1900Z|SELL",
-   "last_error": null,
-   "message_id": 90,
-   "sent_at": "2026-11-08T20:43:43Z",
-   "signal": {
-    "candle_ts": "2026-11-08T19:00:00Z",
-    "candles_ago": 0,
-    "detected_at": "2026-11-08T20:40:37Z",
-    "direction": "SELL",
-    "entry": 88.18496,
-    "id": "po3flux-v5|NZDJPY|1H|20261108T1900Z|SELL",
-    "status": "OPEN",
-    "status_ts": null,
-    "stop_loss": 88.77049107521069,
-    "strategy": "ICT Power of Three | Flux Charts",
-    "symbol": "NZDJPY",
-    "take_profit": 87.68140327531881,
-    "timeframe": "1H",
-    "values": {
-     "accumulation_bottom": 87.48853744332928,
-     "accumulation_top": 88.20654255667073,
-     "atr": 0.1171062150421365,
-     "manipulation_bottom": 87.48001,
-     "manipulation_direction": "Bullish",
-     "manipulation_top": 88.32098
-    }
-   },
-   "status": "sent",
-   "symbol": "NZDJPY"
   },
   "po3flux-v5|NZDJPY|1H|20261113T1100Z|BUY": {
    "attempts": 0,
@@ -3890,40 +3750,40 @@
    "status": "sent",
    "symbol": "NZDJPY"
   },
-  "po3flux-v5|NZDUSD|1H|20261108T1800Z|SELL": {
+  "po3flux-v5|NZDJPY|1H|20261208T1600Z|SELL": {
    "attempts": 0,
-   "candle_ts": "2026-11-08T18:00:00Z",
-   "detected_at": "2026-11-08T19:46:17Z",
+   "candle_ts": "2026-12-08T16:00:00Z",
+   "detected_at": "2026-12-08T20:19:04Z",
    "direction": "SELL",
-   "id": "po3flux-v5|NZDUSD|1H|20261108T1800Z|SELL",
+   "id": "po3flux-v5|NZDJPY|1H|20261208T1600Z|SELL",
    "last_error": null,
-   "message_id": 89,
-   "sent_at": "2026-11-08T19:50:24Z",
+   "message_id": 191,
+   "sent_at": "2026-12-08T20:22:10Z",
    "signal": {
-    "candle_ts": "2026-11-08T18:00:00Z",
-    "candles_ago": 0,
-    "detected_at": "2026-11-08T19:46:17Z",
+    "candle_ts": "2026-12-08T16:00:00Z",
+    "candles_ago": 3,
+    "detected_at": "2026-12-08T20:19:04Z",
     "direction": "SELL",
-    "entry": 0.55564,
-    "id": "po3flux-v5|NZDUSD|1H|20261108T1800Z|SELL",
+    "entry": 86.95864,
+    "id": "po3flux-v5|NZDJPY|1H|20261208T1600Z|SELL",
     "status": "OPEN",
     "status_ts": null,
-    "stop_loss": 0.5586542797162813,
+    "stop_loss": 87.5589799192632,
     "strategy": "ICT Power of Three | Flux Charts",
-    "symbol": "NZDUSD",
-    "take_profit": 0.5530477194439981,
+    "symbol": "NZDJPY",
+    "take_profit": 86.44234766943366,
     "timeframe": "1H",
     "values": {
-     "accumulation_bottom": 0.5524204945198533,
-     "accumulation_top": 0.5562295054801467,
-     "atr": 0.0006028559432562572,
-     "manipulation_bottom": 0.55082,
+     "accumulation_bottom": 86.3276712874461,
+     "accumulation_top": 86.8887987125539,
+     "atr": 0.12006798385263698,
+     "manipulation_bottom": 86.77098,
      "manipulation_direction": "Bullish",
-     "manipulation_top": 0.55687
+     "manipulation_top": 86.96537
     }
    },
    "status": "sent",
-   "symbol": "NZDUSD"
+   "symbol": "NZDJPY"
   },
   "po3flux-v5|NZDUSD|1H|20261115T1900Z|SELL": {
    "attempts": 0,
@@ -4630,7 +4490,7 @@
   "AUDCAD": {
    "consecutive_failures": 0,
    "initialized": true,
-   "last_processed_ts": "2026-12-08T06:00:00Z",
+   "last_processed_ts": "2026-12-08T19:00:00Z",
    "machine": {
     "acc_bottom": 0.9422098892568596,
     "acc_end_bottom": 0.94204,
@@ -4656,12 +4516,12 @@
     "tp_target": 0.9448640947054772
    },
    "mode": "incremental",
-   "updated_at": "2026-12-08T07:38:11Z"
+   "updated_at": "2026-12-08T20:19:04Z"
   },
   "AUDCHF": {
    "consecutive_failures": 0,
    "initialized": true,
-   "last_processed_ts": "2026-12-08T06:00:00Z",
+   "last_processed_ts": "2026-12-08T19:00:00Z",
    "machine": {
     "acc_bottom": 0.5592887051714327,
     "acc_end_bottom": 0.55925,
@@ -4673,26 +4533,26 @@
     "entry_price": 0.5597,
     "entry_ts": "2026-12-08T01:00:00Z",
     "entry_type": "Long",
-    "exit_price": null,
-    "exit_ts": null,
+    "exit_price": 0.5631794150075435,
+    "exit_ts": "2026-12-08T19:00:00Z",
     "manip_bottom": 0.55872,
     "manip_direction": "Bearish",
     "manip_end_ts": "2026-12-08T01:00:00Z",
     "manip_start_ts": "2026-12-07T23:00:00Z",
     "manip_top": 0.56087,
-    "outcome": null,
+    "outcome": "Take Profit",
     "sl_target": 0.5556541685958796,
     "start_ts": "2026-12-01T05:00:00Z",
-    "state": "Entry Taken",
+    "state": "Done",
     "tp_target": 0.5631794150075435
    },
    "mode": "incremental",
-   "updated_at": "2026-12-08T07:38:11Z"
+   "updated_at": "2026-12-08T20:19:04Z"
   },
   "AUDJPY": {
    "consecutive_failures": 0,
    "initialized": true,
-   "last_processed_ts": "2026-12-08T06:00:00Z",
+   "last_processed_ts": "2026-12-08T19:00:00Z",
    "machine": {
     "acc_bottom": 105.48240543981049,
     "acc_end_bottom": 105.44379,
@@ -4704,26 +4564,26 @@
     "entry_price": 105.23912,
     "entry_ts": "2026-12-08T00:00:00Z",
     "entry_type": "Long",
-    "exit_price": null,
-    "exit_ts": null,
+    "exit_price": 105.77883991764101,
+    "exit_ts": "2026-12-08T19:00:00Z",
     "manip_bottom": 105.20055,
     "manip_direction": "Bearish",
     "manip_end_ts": "2026-12-08T00:00:00Z",
     "manip_start_ts": "2026-12-07T22:00:00Z",
     "manip_top": 105.58935,
-    "outcome": null,
+    "outcome": "Take Profit",
     "sl_target": 104.61153870041743,
     "start_ts": "2026-12-01T13:00:00Z",
-    "state": "Entry Taken",
+    "state": "Done",
     "tp_target": 105.77883991764101
    },
    "mode": "incremental",
-   "updated_at": "2026-12-08T07:38:11Z"
+   "updated_at": "2026-12-08T20:19:04Z"
   },
   "AUDNZD": {
    "consecutive_failures": 0,
    "initialized": true,
-   "last_processed_ts": "2026-12-08T06:00:00Z",
+   "last_processed_ts": "2026-12-08T19:00:00Z",
    "machine": {
     "acc_bottom": null,
     "acc_end_bottom": null,
@@ -4749,12 +4609,12 @@
     "tp_target": null
    },
    "mode": "incremental",
-   "updated_at": "2026-12-08T07:38:11Z"
+   "updated_at": "2026-12-08T20:19:04Z"
   },
   "AUDUSD": {
    "consecutive_failures": 0,
    "initialized": true,
-   "last_processed_ts": "2026-12-08T06:00:00Z",
+   "last_processed_ts": "2026-12-08T19:00:00Z",
    "machine": {
     "acc_bottom": null,
     "acc_end_bottom": null,
@@ -4780,43 +4640,43 @@
     "tp_target": null
    },
    "mode": "incremental",
-   "updated_at": "2026-12-08T07:38:11Z"
+   "updated_at": "2026-12-08T20:19:04Z"
   },
   "CADCHF": {
    "consecutive_failures": 0,
    "initialized": true,
-   "last_processed_ts": "2026-12-08T06:00:00Z",
+   "last_processed_ts": "2026-12-08T19:00:00Z",
    "machine": {
     "acc_bottom": 0.5963660803774105,
-    "acc_end_bottom": null,
-    "acc_end_top": null,
-    "acc_end_ts": "2026-12-08T06:00:00Z",
+    "acc_end_bottom": 0.59864,
+    "acc_end_top": 0.60031,
+    "acc_end_ts": "2026-12-08T13:00:00Z",
     "acc_start_ts": "2026-12-04T06:00:00Z",
     "acc_top": 0.6002439196225896,
-    "entry_atr": null,
-    "entry_price": null,
-    "entry_ts": null,
-    "entry_type": null,
+    "entry_atr": 0.0006866006525162902,
+    "entry_price": 0.60049,
+    "entry_ts": "2026-12-08T18:00:00Z",
+    "entry_type": "Short",
     "exit_price": null,
     "exit_ts": null,
-    "manip_bottom": null,
-    "manip_direction": null,
-    "manip_end_ts": null,
-    "manip_start_ts": null,
-    "manip_top": null,
+    "manip_bottom": 0.59864,
+    "manip_direction": "Bullish",
+    "manip_end_ts": "2026-12-08T18:00:00Z",
+    "manip_start_ts": "2026-12-08T13:00:00Z",
+    "manip_top": 0.6007,
     "outcome": null,
-    "sl_target": null,
+    "sl_target": 0.6039230032625814,
     "start_ts": "2026-11-30T15:00:00Z",
-    "state": "Waiting For Accumulation End",
-    "tp_target": null
+    "state": "Entry Taken",
+    "tp_target": 0.59753761719418
    },
    "mode": "incremental",
-   "updated_at": "2026-12-08T07:38:11Z"
+   "updated_at": "2026-12-08T20:19:04Z"
   },
   "CADJPY": {
    "consecutive_failures": 0,
    "initialized": true,
-   "last_processed_ts": "2026-12-08T06:00:00Z",
+   "last_processed_ts": "2026-12-08T19:00:00Z",
    "machine": {
     "acc_bottom": 112.8277345787496,
     "acc_end_bottom": 112.77799,
@@ -4842,12 +4702,12 @@
     "tp_target": 113.18199188748824
    },
    "mode": "incremental",
-   "updated_at": "2026-12-08T07:38:11Z"
+   "updated_at": "2026-12-08T20:19:04Z"
   },
   "CHFJPY": {
    "consecutive_failures": 0,
    "initialized": true,
-   "last_processed_ts": "2026-12-08T06:00:00Z",
+   "last_processed_ts": "2026-12-08T19:00:00Z",
    "machine": {
     "acc_bottom": 188.44273815258182,
     "acc_end_bottom": 188.26297,
@@ -4873,12 +4733,12 @@
     "tp_target": 189.10580930525492
    },
    "mode": "incremental",
-   "updated_at": "2026-12-08T07:38:11Z"
+   "updated_at": "2026-12-08T20:19:04Z"
   },
   "EURAUD": {
    "consecutive_failures": 0,
    "initialized": true,
-   "last_processed_ts": "2026-12-08T06:00:00Z",
+   "last_processed_ts": "2026-12-08T19:00:00Z",
    "machine": {
     "acc_bottom": null,
     "acc_end_bottom": null,
@@ -4904,12 +4764,12 @@
     "tp_target": null
    },
    "mode": "incremental",
-   "updated_at": "2026-12-08T07:38:11Z"
+   "updated_at": "2026-12-08T20:19:04Z"
   },
   "EURCAD": {
    "consecutive_failures": 0,
    "initialized": true,
-   "last_processed_ts": "2026-12-08T06:00:00Z",
+   "last_processed_ts": "2026-12-08T19:00:00Z",
    "machine": {
     "acc_bottom": null,
     "acc_end_bottom": null,
@@ -4935,12 +4795,12 @@
     "tp_target": null
    },
    "mode": "incremental",
-   "updated_at": "2026-12-08T07:38:11Z"
+   "updated_at": "2026-12-08T20:19:04Z"
   },
   "EURCHF": {
    "consecutive_failures": 0,
    "initialized": true,
-   "last_processed_ts": "2026-12-08T06:00:00Z",
+   "last_processed_ts": "2026-12-08T19:00:00Z",
    "machine": {
     "acc_bottom": null,
     "acc_end_bottom": null,
@@ -4966,17 +4826,17 @@
     "tp_target": null
    },
    "mode": "incremental",
-   "updated_at": "2026-12-08T07:38:11Z"
+   "updated_at": "2026-12-08T20:19:04Z"
   },
   "EURGBP": {
    "consecutive_failures": 0,
    "initialized": true,
-   "last_processed_ts": "2026-12-08T06:00:00Z",
+   "last_processed_ts": "2026-12-08T19:00:00Z",
    "machine": {
     "acc_bottom": 0.8284091038890353,
     "acc_end_bottom": null,
     "acc_end_top": null,
-    "acc_end_ts": "2026-12-08T06:00:00Z",
+    "acc_end_ts": "2026-12-08T19:00:00Z",
     "acc_start_ts": "2026-10-30T06:00:00Z",
     "acc_top": 0.8427208961109647,
     "entry_atr": null,
@@ -4997,12 +4857,12 @@
     "tp_target": null
    },
    "mode": "incremental",
-   "updated_at": "2026-12-08T07:38:11Z"
+   "updated_at": "2026-12-08T20:19:04Z"
   },
   "EURJPY": {
    "consecutive_failures": 0,
    "initialized": true,
-   "last_processed_ts": "2026-12-08T06:00:00Z",
+   "last_processed_ts": "2026-12-08T19:00:00Z",
    "machine": {
     "acc_bottom": 173.76095945344977,
     "acc_end_bottom": 174.73954,
@@ -5028,19 +4888,19 @@
     "tp_target": 175.54939480166908
    },
    "mode": "incremental",
-   "updated_at": "2026-12-08T07:38:11Z"
+   "updated_at": "2026-12-08T20:19:04Z"
   },
   "EURNZD": {
    "consecutive_failures": 0,
    "initialized": true,
-   "last_processed_ts": "2026-12-08T06:00:00Z",
+   "last_processed_ts": "2026-12-08T19:00:00Z",
    "machine": {
-    "acc_bottom": null,
+    "acc_bottom": 2.0064816892112556,
     "acc_end_bottom": null,
     "acc_end_top": null,
-    "acc_end_ts": null,
-    "acc_start_ts": null,
-    "acc_top": null,
+    "acc_end_ts": "2026-12-08T19:00:00Z",
+    "acc_start_ts": "2026-12-06T20:00:00Z",
+    "acc_top": 2.0182283107887447,
     "entry_atr": null,
     "entry_price": null,
     "entry_ts": null,
@@ -5055,16 +4915,16 @@
     "outcome": null,
     "sl_target": null,
     "start_ts": "2026-12-06T20:00:00Z",
-    "state": "Waiting For Accumulation",
+    "state": "Waiting For Accumulation End",
     "tp_target": null
    },
    "mode": "incremental",
-   "updated_at": "2026-12-08T07:38:11Z"
+   "updated_at": "2026-12-08T20:19:04Z"
   },
   "EURUSD": {
    "consecutive_failures": 0,
    "initialized": true,
-   "last_processed_ts": "2026-12-08T06:00:00Z",
+   "last_processed_ts": "2026-12-08T19:00:00Z",
    "machine": {
     "acc_bottom": 1.0794163719353398,
     "acc_end_bottom": 1.07904,
@@ -5090,12 +4950,12 @@
     "tp_target": 1.0811845284625141
    },
    "mode": "incremental",
-   "updated_at": "2026-12-08T07:38:11Z"
+   "updated_at": "2026-12-08T20:19:04Z"
   },
   "GBPAUD": {
    "consecutive_failures": 0,
    "initialized": true,
-   "last_processed_ts": "2026-12-08T06:00:00Z",
+   "last_processed_ts": "2026-12-08T19:00:00Z",
    "machine": {
     "acc_bottom": null,
     "acc_end_bottom": null,
@@ -5121,12 +4981,12 @@
     "tp_target": null
    },
    "mode": "incremental",
-   "updated_at": "2026-12-08T07:38:11Z"
+   "updated_at": "2026-12-08T20:19:04Z"
   },
   "GBPCAD": {
    "consecutive_failures": 0,
    "initialized": true,
-   "last_processed_ts": "2026-12-08T06:00:00Z",
+   "last_processed_ts": "2026-12-08T19:00:00Z",
    "machine": {
     "acc_bottom": 1.8428681491005177,
     "acc_end_bottom": 1.84748,
@@ -5152,12 +5012,12 @@
     "tp_target": 1.8449035697402707
    },
    "mode": "incremental",
-   "updated_at": "2026-12-08T07:38:11Z"
+   "updated_at": "2026-12-08T20:19:04Z"
   },
   "GBPCHF": {
    "consecutive_failures": 0,
    "initialized": true,
-   "last_processed_ts": "2026-12-08T06:00:00Z",
+   "last_processed_ts": "2026-12-08T19:00:00Z",
    "machine": {
     "acc_bottom": 1.1012091006976579,
     "acc_end_bottom": 1.10533,
@@ -5183,12 +5043,12 @@
     "tp_target": 1.1041108608437706
    },
    "mode": "incremental",
-   "updated_at": "2026-12-08T07:38:11Z"
+   "updated_at": "2026-12-08T20:19:04Z"
   },
   "GBPJPY": {
    "consecutive_failures": 0,
    "initialized": true,
-   "last_processed_ts": "2026-12-08T06:00:00Z",
+   "last_processed_ts": "2026-12-08T19:00:00Z",
    "machine": {
     "acc_bottom": 208.36657767358125,
     "acc_end_bottom": 208.90581,
@@ -5200,26 +5060,26 @@
     "entry_price": 208.41999,
     "entry_ts": "2026-12-07T13:00:00Z",
     "entry_type": "Long",
-    "exit_price": null,
-    "exit_ts": null,
+    "exit_price": 209.2017783862969,
+    "exit_ts": "2026-12-08T19:00:00Z",
     "manip_bottom": 208.23717,
     "manip_direction": "Bearish",
     "manip_end_ts": "2026-12-07T13:00:00Z",
     "manip_start_ts": "2026-12-07T02:00:00Z",
     "manip_top": 209.01342,
-    "outcome": null,
+    "outcome": "Take Profit",
     "sl_target": 207.5109337368641,
     "start_ts": "2026-12-01T08:00:00Z",
-    "state": "Entry Taken",
+    "state": "Done",
     "tp_target": 209.2017783862969
    },
    "mode": "incremental",
-   "updated_at": "2026-12-08T07:38:11Z"
+   "updated_at": "2026-12-08T20:19:04Z"
   },
   "GBPNZD": {
    "consecutive_failures": 0,
    "initialized": true,
-   "last_processed_ts": "2026-12-08T06:00:00Z",
+   "last_processed_ts": "2026-12-08T19:00:00Z",
    "machine": {
     "acc_bottom": null,
     "acc_end_bottom": null,
@@ -5245,12 +5105,12 @@
     "tp_target": null
    },
    "mode": "incremental",
-   "updated_at": "2026-12-08T07:38:11Z"
+   "updated_at": "2026-12-08T20:19:04Z"
   },
   "GBPUSD": {
    "consecutive_failures": 0,
    "initialized": true,
-   "last_processed_ts": "2026-12-08T06:00:00Z",
+   "last_processed_ts": "2026-12-08T19:00:00Z",
    "machine": {
     "acc_bottom": 1.2972668912685172,
     "acc_end_bottom": 1.29941,
@@ -5276,12 +5136,12 @@
     "tp_target": null
    },
    "mode": "incremental",
-   "updated_at": "2026-12-08T07:38:11Z"
+   "updated_at": "2026-12-08T20:19:04Z"
   },
   "NZDCAD": {
    "consecutive_failures": 0,
    "initialized": true,
-   "last_processed_ts": "2026-12-08T06:00:00Z",
+   "last_processed_ts": "2026-12-08T19:00:00Z",
    "machine": {
     "acc_bottom": null,
     "acc_end_bottom": null,
@@ -5307,12 +5167,12 @@
     "tp_target": null
    },
    "mode": "incremental",
-   "updated_at": "2026-12-08T07:38:11Z"
+   "updated_at": "2026-12-08T20:19:04Z"
   },
   "NZDCHF": {
    "consecutive_failures": 0,
    "initialized": true,
-   "last_processed_ts": "2026-12-08T06:00:00Z",
+   "last_processed_ts": "2026-12-08T19:00:00Z",
    "machine": {
     "acc_bottom": null,
     "acc_end_bottom": null,
@@ -5338,43 +5198,43 @@
     "tp_target": null
    },
    "mode": "incremental",
-   "updated_at": "2026-12-08T07:38:11Z"
+   "updated_at": "2026-12-08T20:19:04Z"
   },
   "NZDJPY": {
    "consecutive_failures": 0,
    "initialized": true,
-   "last_processed_ts": "2026-12-08T06:00:00Z",
+   "last_processed_ts": "2026-12-08T19:00:00Z",
    "machine": {
-    "acc_bottom": null,
-    "acc_end_bottom": null,
-    "acc_end_top": null,
-    "acc_end_ts": null,
-    "acc_start_ts": null,
-    "acc_top": null,
-    "entry_atr": null,
-    "entry_price": null,
-    "entry_ts": null,
-    "entry_type": null,
+    "acc_bottom": 86.3276712874461,
+    "acc_end_bottom": 86.77098,
+    "acc_end_top": 86.89643,
+    "acc_end_ts": "2026-12-08T13:00:00Z",
+    "acc_start_ts": "2026-12-06T20:00:00Z",
+    "acc_top": 86.8887987125539,
+    "entry_atr": 0.12006798385263698,
+    "entry_price": 86.95864,
+    "entry_ts": "2026-12-08T16:00:00Z",
+    "entry_type": "Short",
     "exit_price": null,
     "exit_ts": null,
-    "manip_bottom": null,
-    "manip_direction": null,
-    "manip_end_ts": null,
-    "manip_start_ts": null,
-    "manip_top": null,
+    "manip_bottom": 86.77098,
+    "manip_direction": "Bullish",
+    "manip_end_ts": "2026-12-08T16:00:00Z",
+    "manip_start_ts": "2026-12-08T13:00:00Z",
+    "manip_top": 86.96537,
     "outcome": null,
-    "sl_target": null,
+    "sl_target": 87.5589799192632,
     "start_ts": "2026-12-06T21:00:00Z",
-    "state": "Waiting For Accumulation",
-    "tp_target": null
+    "state": "Entry Taken",
+    "tp_target": 86.44234766943366
    },
    "mode": "incremental",
-   "updated_at": "2026-12-08T07:38:11Z"
+   "updated_at": "2026-12-08T20:19:04Z"
   },
   "NZDUSD": {
    "consecutive_failures": 0,
    "initialized": true,
-   "last_processed_ts": "2026-12-08T06:00:00Z",
+   "last_processed_ts": "2026-12-08T19:00:00Z",
    "machine": {
     "acc_bottom": null,
     "acc_end_bottom": null,
@@ -5400,12 +5260,12 @@
     "tp_target": null
    },
    "mode": "incremental",
-   "updated_at": "2026-12-08T07:38:11Z"
+   "updated_at": "2026-12-08T20:19:04Z"
   },
   "USDCAD": {
    "consecutive_failures": 0,
    "initialized": true,
-   "last_processed_ts": "2026-12-08T06:00:00Z",
+   "last_processed_ts": "2026-12-08T19:00:00Z",
    "machine": {
     "acc_bottom": null,
     "acc_end_bottom": null,
@@ -5431,12 +5291,12 @@
     "tp_target": null
    },
    "mode": "incremental",
-   "updated_at": "2026-12-08T07:38:11Z"
+   "updated_at": "2026-12-08T20:19:04Z"
   },
   "USDCHF": {
    "consecutive_failures": 0,
    "initialized": true,
-   "last_processed_ts": "2026-12-08T06:00:00Z",
+   "last_processed_ts": "2026-12-08T19:00:00Z",
    "machine": {
     "acc_bottom": 0.8497512780096722,
     "acc_end_bottom": 0.85151,
@@ -5462,39 +5322,39 @@
     "tp_target": 0.8496859743488677
    },
    "mode": "incremental",
-   "updated_at": "2026-12-08T07:38:11Z"
+   "updated_at": "2026-12-08T20:19:04Z"
   },
   "USDJPY": {
    "consecutive_failures": 0,
    "initialized": true,
-   "last_processed_ts": "2026-12-08T06:00:00Z",
+   "last_processed_ts": "2026-12-08T19:00:00Z",
    "machine": {
-    "acc_bottom": 160.34519222914602,
-    "acc_end_bottom": 160.297,
-    "acc_end_top": 160.49721,
-    "acc_end_ts": "2026-12-07T09:00:00Z",
-    "acc_start_ts": "2026-12-03T13:00:00Z",
-    "acc_top": 161.24794777085398,
-    "entry_atr": 0.11523346071769279,
-    "entry_price": 160.318,
-    "entry_ts": "2026-12-07T14:00:00Z",
-    "entry_type": "Long",
+    "acc_bottom": null,
+    "acc_end_bottom": null,
+    "acc_end_top": null,
+    "acc_end_ts": null,
+    "acc_start_ts": null,
+    "acc_top": null,
+    "entry_atr": null,
+    "entry_price": null,
+    "entry_ts": null,
+    "entry_type": null,
     "exit_price": null,
     "exit_ts": null,
-    "manip_bottom": 160.23191,
-    "manip_direction": "Bearish",
-    "manip_end_ts": "2026-12-07T14:00:00Z",
-    "manip_start_ts": "2026-12-07T09:00:00Z",
-    "manip_top": 160.49721,
+    "manip_bottom": null,
+    "manip_direction": null,
+    "manip_end_ts": null,
+    "manip_start_ts": null,
+    "manip_top": null,
     "outcome": null,
-    "sl_target": 159.74183269641154,
-    "start_ts": "2026-12-01T07:00:00Z",
-    "state": "Entry Taken",
-    "tp_target": 160.8135038810861
+    "sl_target": null,
+    "start_ts": "2026-12-08T16:00:00Z",
+    "state": "Waiting For Accumulation",
+    "tp_target": null
    },
    "mode": "incremental",
-   "updated_at": "2026-12-08T07:38:11Z"
+   "updated_at": "2026-12-08T20:19:04Z"
   }
  },
- "updated_at": "2026-12-08T07:38:11Z"
+ "updated_at": "2026-12-08T20:19:04Z"
 }
